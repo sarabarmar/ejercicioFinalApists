@@ -9,7 +9,7 @@ import {
     deleteEnrollement,
 } from "../controllers/enrollements.controller";
 
-import { EnrollementSchema, EnrollementUpdateSchema } from "../validations/enrollement.schema";
+import { EnrollementSchema, EnrollementUpdateSchema } from "../validations/enrrollement.shema";
 import { validateSchema } from "../middlewares/validate-zod.middleware";
 import { validateCourseCapacity } from "../middlewares/validate-course-capacity.middleware";
 

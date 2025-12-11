@@ -8,7 +8,7 @@ import {
 } from "../controllers/courses.controller";
 
 import { validateSchema } from "../middlewares/validate-zod.middleware";
-import { CourseSchema, CourseUpdateSchema } from "../validations/course.schema";
+import { CourseSchema, CourseUpdateSchema } from "../validations/course.shema"; 
 
 const router = Router();
 
